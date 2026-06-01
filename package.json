@@ -1,0 +1,19 @@
+{
+  "name": "collab-board",
+  "version": "1.0.0",
+  "description": "Collaborative project management board with auth, task cards, comments, notifications, and realtime updates.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node server.js --seed"
+  },
+  "keywords": [
+    "project-management",
+    "kanban",
+    "websocket",
+    "auth"
+  ],
+  "author": "",
+  "license": "MIT"
+}
